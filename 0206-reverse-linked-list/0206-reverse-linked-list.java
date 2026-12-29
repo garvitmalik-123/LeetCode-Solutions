@@ -22,7 +22,7 @@ class Solution {
         int len=list.size();
         ListNode revhead=list.get(len-1);
         ListNode ptr=revhead;
-        for(int i=len-1;i>0;i--){
+        for(int i=len-1; i>0;i--){
             ptr.next=list.get(i-1);
             ptr=ptr.next;
         }
