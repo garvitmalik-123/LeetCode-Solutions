@@ -13,19 +13,20 @@ class Solution {
         if(head==null || head.next==null){
             return head;
         }
-        Stack<ListNode>stack=new Stack<>();
+        ArrayList<ListNode>list=new ArrayList<>();
         ListNode temp=head;
         while(temp!=null){
-            stack.push(temp);
+            list.add(temp);
             temp=temp.next;
         }
-        ListNode revHead=stack.pop();
-        ListNode ptr=revHead;
-        while(!stack.isEmpty()){
-            ptr.next=stack.pop();
+        int len=list.size();
+        ListNode revhead=list.get(len-1);
+        ListNode ptr=revhead;
+        for(int i=len-1;i>0;i--){
+            ptr.next=list.get(i-1);
             ptr=ptr.next;
         }
         ptr.next=null;
-        return revHead;
+        return revhead;
     }
 }
