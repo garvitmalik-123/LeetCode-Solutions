@@ -276,6 +276,7 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/1669-merge-in-between-linked-lists) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -310,6 +311,7 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [3483-unique-3-digit-even-numbers](https://github.com/garvitmalik-123/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Matrix
