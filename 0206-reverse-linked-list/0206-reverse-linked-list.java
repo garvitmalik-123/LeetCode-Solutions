@@ -13,14 +13,19 @@ class Solution {
         if(head==null || head.next==null){
             return head;
         }
-        ListNode prev=null;
-        ListNode curr=head;
-        while(curr!=null){
-            ListNode next=curr.next;
-            curr.next=prev;
-            prev=curr;
-            curr=next;
+        Stack<ListNode>stack=new Stack<>();
+        ListNode temp=head;
+        while(temp!=null){
+            stack.push(temp);
+            temp=temp.next;
         }
-        return prev;
+        ListNode revhead=stack.pop();
+        ListNode prev=revhead;
+        while(!stack.isEmpty()){
+            prev.next=stack.pop();
+            prev=prev.next;
+        }
+        prev.next=null;
+        return revhead;
     }
 }
