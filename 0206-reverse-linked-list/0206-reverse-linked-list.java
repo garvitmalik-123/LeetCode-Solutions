@@ -10,23 +10,17 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        if(head==null || head.next==null){
+        if(head==null ||head.next==null){
             return head;
         }
-        ArrayList<ListNode>list=new ArrayList<>();
-        ListNode temp=head;
-        while(temp!=null){
-            list.add(temp);
-            temp=temp.next;
+        ListNode prev=null;
+        ListNode curr=head;
+        while(curr!=null){
+            ListNode next=curr.next;
+            curr.next=prev;
+            prev=curr;
+            curr=next;
         }
-        int len=list.size();
-        ListNode revhead=list.get(len-1);
-        ListNode ptr=revhead;
-        for(int i=list.size();i>0;i--){
-            ptr.next=list.get(i-1);
-            ptr=ptr.next;
-        }
-        ptr.next=null;
-        return revhead;
+        return prev;
     }
 }
