@@ -13,13 +13,17 @@ class Solution {
         if(head==null || head.next==null){
             return head;
         }
+        ListNode dummy=new ListNode(-1);
+        dummy.next=head;
         ListNode curr=head;
         while(curr.next!=null){
             ListNode next=curr.next;
             curr.next=next.next;
             next.next=head;
+            dummy.next=next;
             head=next;
         }
-        return head;
+        return dummy.next;
+    
     }
 }
